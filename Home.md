@@ -4,7 +4,7 @@
 2. [API Login](#API-Login)
 3. [Api Refresh Token](#API-Refresh-Token)
 4. [Api Scholars](#API-Scholars)
-# API Register
+## API Register
 ## API Login
-### API Refresh Token
-#### API Scholars
+## API Refresh Token
+## API Scholars
