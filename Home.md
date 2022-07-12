@@ -5,6 +5,10 @@
 3. [Api Refresh Token](#API-Refresh-Token)
 4. [Api Scholars](#API-Scholars)
 ## API Register
+The registration API allows the client to register users by entering their username and password
 ## API Login
+The authentication API allows the client to authenticate with the application by entering their username and password. The server responds with the token to be able to access the resources.
 ## API Refresh Token
+The refresh token is used to generate a new access token. Typically, if the access token has an expiration date, once it expires, the user would have to authenticate again to get an access token. With the refresh token, this step can be skipped and with a request to the API obtain a new access token that allows the user to continue accessing the application's resources.
 ## API Scholars
+The scholar API lists all scholars available to the authenticated user
